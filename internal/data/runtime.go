@@ -36,6 +36,6 @@ func (r *Runtime) UnmarshalJSON(jsonValue []byte) error {
 		return err
 	}
 	*r = Runtime(i)
-	
+
 	return nil
 }
